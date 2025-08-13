@@ -40,13 +40,13 @@ portfolio/
 
 3. **Set up environment variables** in `.env`:
    ```
-   SMTP_HOST=smtp.zoho.com
+   SMTP_HOST=your-smtp-host
    SMTP_PORT=587
    SMTP_SECURE=false
-   SMTP_USER=you@yourdomain.com
-   SMTP_PASS=your_app_specific_password
-   FROM_EMAIL=you@yourdomain.com
-   TO_EMAIL=you@yourdomain.com
+   SMTP_USER=your-email@example.com
+   SMTP_PASS=YOUR_SMTP_PASSWORD
+   FROM_EMAIL=your-email@example.com
+   TO_EMAIL=recipient-email@example.com
    ```
 
 4. **Run locally with Netlify CLI**:
