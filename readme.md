@@ -38,7 +38,13 @@ portfolio/
    npm install
    ```
 
-3. **Set up environment variables** in `.env`:
+2.5 **Install Netlify CLI** (if not already installed):
+   ```bash
+   npm install -g netlify-cli
+   ```
+   This allows you to run and test Netlify Functions locally, as well as deploy from the command line.
+
+4. **Set up environment variables** in `.env`:
    ```
    SMTP_HOST=your-smtp-host
    SMTP_PORT=587
@@ -48,7 +54,7 @@ portfolio/
    FROM_EMAIL=your-email@example.com
    ```
 
-4. **Run locally with Netlify CLI**:
+5. **Run locally with Netlify CLI**:
    ```bash
    netlify dev
    ```
