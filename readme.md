@@ -1,0 +1,70 @@
+# Viplav Fauzdar — AI Engineering Consultant Portfolio
+
+This is the source code for my personal portfolio website, built with **HTML**, **Tailwind CSS**, and deployed on **Netlify**.
+
+The site showcases my work as an AI Engineering Consultant, including:
+- AI-powered application demos (Agentic AI + Dashboards)
+- Recent writing pulled from my Medium blog
+- Contact form with SMTP integration (Zoho Mail)
+
+## 🚀 Features
+- **Responsive design** using Tailwind CSS
+- **Dynamic Medium posts** loaded via RSS + preview text
+- **Live project previews** with hover effects
+- **Contact form** wired to a Netlify Function using Nodemailer + Zoho Mail SMTP
+- **Dark mode** support
+- Deployed and hosted on Netlify with CI/CD
+
+## 📂 Project Structure
+```
+portfolio/
+├── assets/                # Images, icons, and static files
+├── netlify/functions/     # Serverless functions (contact form handler)
+├── index.html              # Main HTML file
+├── package.json            # Dependencies (Nodemailer)
+├── tailwind.config.js      # Tailwind configuration
+└── readme.md               # This file
+```
+
+## 🛠 Local Development
+1. **Clone the repo**:
+   ```bash
+   git clone https://github.com/yourusername/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Set up environment variables** in `.env`:
+   ```
+   SMTP_HOST=smtp.zoho.com
+   SMTP_PORT=587
+   SMTP_SECURE=false
+   SMTP_USER=you@yourdomain.com
+   SMTP_PASS=your_app_specific_password
+   FROM_EMAIL=you@yourdomain.com
+   TO_EMAIL=you@yourdomain.com
+   ```
+
+4. **Run locally with Netlify CLI**:
+   ```bash
+   netlify dev
+   ```
+   This serves your site at `http://localhost:8888` and runs Netlify Functions locally.
+
+## 🌐 Deployment
+- Push changes to `main` and Netlify will automatically rebuild and deploy.
+- Environment variables are configured in **Netlify → Site Settings → Environment variables**.
+
+## 📧 Contact Form
+- Uses a Netlify serverless function (`netlify/functions/contact.js`) with Nodemailer.
+- SMTP configured for Zoho Mail but works with any SMTP provider.
+
+## 📜 License
+This project is open-source and available under the [MIT License](LICENSE).
+
+---
+**Author:** Viplav Fauzdar — [Portfolio](https://viplav-astro-portfolio.netlify.app) | [Medium](https://medium.com/@yourmediumusername) | [GitHub](https://github.com/viplavfauzdar)
