@@ -46,7 +46,7 @@ portfolio/
    SMTP_USER=your-email@example.com
    SMTP_PASS=YOUR_SMTP_PASSWORD
    FROM_EMAIL=your-email@example.com
-   TO_EMAIL=example@example.com
+   TO_EMAIL=<example@example.com>
    ```
 
 4. **Run locally with Netlify CLI**:
