@@ -1,0 +1,84 @@
+name: Update profile README
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1" # every Monday 06:00 UTC
+
+permissions:
+  contents: write  # required to push README changes
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Install jq (for JSON parsing)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y jq
+
+      - name: Fetch Medium (top 5)
+        id: medium
+        shell: bash
+        run: |
+          set -euo pipefail
+          FEED_URL="https://api.rss2json.com/v1/api.json?rss_url=$(python3 - <<'PY'
+from urllib.parse import quote
+print(quote('https://medium.com/feed/@viplav.fauzdar'))
+PY
+)"
+          curl -fsSL "$FEED_URL" | jq -r '
+            .items[0:5] | map("- [" + .title + "](" + .link + ")") | join("\n")
+          ' > medium_list.md
+
+      - name: Build README content
+        shell: bash
+        run: |
+          cat > README.md <<'MD'
+# AI Engineering that Ships
+**MVPs, Agents, and Workflows you can run in prod.**
+
+I’m Viplav — an **AI Engineering Consultant**. I build:
+- **Agentic workflows & private LLMs** (LangChain, Ollama)
+- **Real‑time dashboards** (Streamlit/React)
+- **Enterprise backends** (Java/Spring Boot, FastAPI)
+
+25+ yrs in engineering, from Fortune 1000 systems to scrappy MVPs. I favor boring‑reliable over hype: ship small, iterate fast, automate everything.
+
+## Now building
+- AI Trading Bot (LSTM + live dashboard)
+- Agentic Research Assistant (Graph‑augmented RAG)
+- Raspberry Pi Smart Garage (local‑first control)
+
+## Latest on Medium
+<!-- medium:start -->
+MD
+          cat medium_list.md >> README.md
+          cat >> README.md <<'MD'
+
+<!-- medium:end -->
+
+## Links
+- 🌐 Portfolio: https://viplavfauzdar.com
+- ✍️ Medium:  https://medium.com/@viplav.fauzdar
+- 💼 LinkedIn: https://linkedin.com/in/viplavfauzdar
+
+> For inquiries, use the contact form on my site (keeps email private and avoids scrapers).
+MD
+
+      - name: Commit changes (if any)
+        shell: bash
+        run: |
+          set -e
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "chore: refresh profile README"
+            git push
+          fi
