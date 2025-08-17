@@ -6,7 +6,7 @@ on:
     - cron: "0 6 * * 1" # every Monday 06:00 UTC
 
 permissions:
-  contents: write  # required to push README changes
+  contents: write
 
 jobs:
   build:
@@ -25,11 +25,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          FEED_URL="https://api.rss2json.com/v1/api.json?rss_url=$(python3 - <<'PY'
-from urllib.parse import quote
-print(quote('https://medium.com/feed/@viplav.fauzdar'))
-PY
-)"
+          FEED_URL="https://api.rss2json.com/v1/api.json?rss_url=https%3A%2F%2Fmedium.com%2Ffeed%2F%40viplav.fauzdar"
           curl -fsSL "$FEED_URL" | jq -r '
             .items[0:5] | map("- [" + .title + "](" + .link + ")") | join("\n")
           ' > medium_list.md
@@ -37,36 +33,36 @@ PY
       - name: Build README content
         shell: bash
         run: |
-          cat > README.md <<'MD'
-# AI Engineering that Ships
-**MVPs, Agents, and Workflows you can run in prod.**
+          cat > README.md <<-'MD'
+	# AI Engineering that Ships
+	**MVPs, Agents, and Workflows you can run in prod.**
 
-I’m Viplav — an **AI Engineering Consultant**. I build:
-- **Agentic workflows & private LLMs** (LangChain, Ollama)
-- **Real‑time dashboards** (Streamlit/React)
-- **Enterprise backends** (Java/Spring Boot, FastAPI)
+	I’m Viplav — an **AI Engineering Consultant**. I build:
+	- **Agentic workflows & private LLMs** (LangChain, Ollama)
+	- **Real‑time dashboards** (Streamlit/React)
+	- **Enterprise backends** (Java/Spring Boot, FastAPI)
 
-25+ yrs in engineering, from Fortune 1000 systems to scrappy MVPs. I favor boring‑reliable over hype: ship small, iterate fast, automate everything.
+	25+ yrs in engineering, from Fortune 1000 systems to scrappy MVPs. I favor boring‑reliable over hype: ship small, iterate fast, automate everything.
 
-## Now building
-- AI Trading Bot (LSTM + live dashboard)
-- Agentic Research Assistant (Graph‑augmented RAG)
-- Raspberry Pi Smart Garage (local‑first control)
+	## Now building
+	- AI Trading Bot (LSTM + live dashboard)
+	- Agentic Research Assistant (Graph‑augmented RAG)
+	- Raspberry Pi Smart Garage (local‑first control)
 
-## Latest on Medium
-<!-- medium:start -->
+	## Latest on Medium
+	<!-- medium:start -->
 MD
           cat medium_list.md >> README.md
-          cat >> README.md <<'MD'
+          cat >> README.md <<-'MD'
 
-<!-- medium:end -->
+	<!-- medium:end -->
 
-## Links
-- 🌐 Portfolio: https://viplavfauzdar.com
-- ✍️ Medium:  https://medium.com/@viplav.fauzdar
-- 💼 LinkedIn: https://linkedin.com/in/viplavfauzdar
+	## Links
+	- 🌐 Portfolio: https://viplavfauzdar.com
+	- ✍️ Medium:  https://medium.com/@viplav.fauzdar
+	- 💼 LinkedIn: https://linkedin.com/in/viplavfauzdar
 
-> For inquiries, use the contact form on my site (keeps email private and avoids scrapers).
+	> For inquiries, use the contact form on my site (keeps email private and avoids scrapers).
 MD
 
       - name: Commit changes (if any)
