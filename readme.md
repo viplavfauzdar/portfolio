@@ -13,6 +13,7 @@ The site showcases my work as an AI Engineering Consultant, including:
 - **Live project previews** with hover effects
 - **Contact form** wired to a Netlify Function using Nodemailer + Zoho Mail SMTP
 - **Dark mode** support
+- **Google Analytics 4** tracking integrated for visitor insights.
 - Deployed and hosted on Netlify with CI/CD
 
 ## 📂 Project Structure
@@ -63,6 +64,7 @@ portfolio/
 ## 🌐 Deployment
 - Push changes to `main` and Netlify will automatically rebuild and deploy.
 - Environment variables are configured in **Netlify → Site Settings → Environment variables**.
+- Google Analytics is now integrated for tracking visitor data.
 
 ## 📧 Contact Form
 - Uses a Netlify serverless function (`netlify/functions/contact.js`) with Nodemailer.
@@ -72,4 +74,4 @@ portfolio/
 This project is open-source and available under the [MIT License](LICENSE).
 
 ---
-**Author:** Viplav Fauzdar — [Portfolio](https://viplav-astro-portfolio.netlify.app) | [Medium](https://medium.com/@yourmediumusername) | [GitHub](https://github.com/viplavfauzdar)
+**Author:** Viplav Fauzdar — [Portfolio](https://viplavfauzdar.com) | [Medium](https://medium.com/@viplav.fauzdar) | [GitHub](https://github.com/viplavfauzdar)
