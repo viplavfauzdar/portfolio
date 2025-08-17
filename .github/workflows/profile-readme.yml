@@ -17,8 +17,7 @@ jobs:
 
       - name: Install jq (for JSON parsing)
         run: |
-          sudo apt-get update
-          sudo apt-get install -y jq
+          sudo apt-get update && sudo apt-get install -y jq
 
       - name: Fetch Medium (top 5)
         id: medium
@@ -33,37 +32,28 @@ jobs:
       - name: Build README content
         shell: bash
         run: |
-          cat > README.md <<-'MD'
-	# AI Engineering that Ships
-	**MVPs, Agents, and Workflows you can run in prod.**
+          set -euo pipefail
+          README_FILE="README.md"
+          START_MARKER="<!-- medium:start -->"
+          END_MARKER="<!-- medium:end -->"
 
-	I’m Viplav — an **AI Engineering Consultant**. I build:
-	- **Agentic workflows & private LLMs** (LangChain, Ollama)
-	- **Real‑time dashboards** (Streamlit/React)
-	- **Enterprise backends** (Java/Spring Boot, FastAPI)
+          # Exit gracefully if markers aren't found in the README.
+          if ! grep -q "$START_MARKER" "$README_FILE" || ! grep -q "$END_MARKER" "$README_FILE"; then
+            echo "Markers '$START_MARKER' and '$END_MARKER' not found in $README_FILE. Skipping update."
+            exit 0
+          fi
 
-	25+ yrs in engineering, from Fortune 1000 systems to scrappy MVPs. I favor boring‑reliable over hype: ship small, iterate fast, automate everything.
+          # Use csplit to break the README into parts, preserving content outside the markers.
+          # The lines with markers themselves are suppressed from the parts.
+          csplit -s -f readme_part_ --suppress-matched "$README_FILE" "/$START_MARKER/" "/$END_MARKER/"
 
-	## Now building
-	- AI Trading Bot (LSTM + live dashboard)
-	- Agentic Research Assistant (Graph‑augmented RAG)
-	- Raspberry Pi Smart Garage (local‑first control)
-
-	## Latest on Medium
-	<!-- medium:start -->
-MD
-          cat medium_list.md >> README.md
-          cat >> README.md <<-'MD'
-
-	<!-- medium:end -->
-
-	## Links
-	- 🌐 Portfolio: https://viplavfauzdar.com
-	- ✍️ Medium:  https://medium.com/@viplav.fauzdar
-	- 💼 LinkedIn: https://linkedin.com/in/viplavfauzdar
-
-	> For inquiries, use the contact form on my site (keeps email private and avoids scrapers).
-MD
+          # Rebuild the README with the updated Medium list between the markers.
+          {
+            cat readme_part_00
+            echo "$START_MARKER"
+            cat medium_list.md
+            echo "$END_MARKER"
+            cat
 
       - name: Commit changes (if any)
         shell: bash
