@@ -30,6 +30,11 @@
   </script>
   <meta name="description"
     content="AI Engineering Consultant — building and deploying practical AI: MVPs, agentic workflows, self‑hosted LLMs, and automation. Built fast, securely, and with taste." />
+  <meta property="og:title" content="Viplav – AI Engineering Consultant" />
+  <meta property="og:description" content="Building agentic systems, AI MVPs, and LangChain dashboards that run in production." />
+  <meta property="og:image" content="https://viplavfauzdar.com/assets/og-preview.png" />
+  <meta property="og:url" content="https://viplavfauzdar.com" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="https://fav.farm/🤖" />
   <style>
     /* Smooth dark-mode transition */
@@ -88,11 +93,11 @@
             projects</a>
         </div>
         <div class="mt-6 flex flex-wrap gap-2 text-xs">
+          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#Jeeves</span>
           <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#TradingBot</span>
           <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#NicheRadar</span>
-          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#RaspberryPiGarage</span>
-          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#SupplementsTracker</span>
-          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#TechWhisperer</span>
+          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#RealEstateScreener</span>
+          <span class="px-2 py-1 rounded-full bg-slate-100 dark:bg-slate-800">#AstroPortfolio</span>
         </div>
       </div>
       <div class="relative">
@@ -211,26 +216,142 @@
     </div>
   </section>
 
+  <!-- Agentic Experiments -->
+  <section class="py-12 border-t border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl font-bold">🧠 Agentic Experiments</h2>
+      <p class="mt-3 text-slate-600 dark:text-slate-300">
+        Beyond production builds, I explore autonomous agents, reasoning graphs, and on-device inference.
+      </p>
+      <ul class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm text-slate-600 dark:text-slate-300">
+        <li class="rounded-2xl border border-slate-200 dark:border-slate-800 p-5">
+          <b>Jeeves</b> — Multi-agent personal assistant with context memory and task chaining.
+        </li>
+        <li class="rounded-2xl border border-slate-200 dark:border-slate-800 p-5">
+          <b>Vertex AI POC</b> — Gemini integration with local model fallback and usage tracking.
+        </li>
+        <li class="rounded-2xl border border-slate-200 dark:border-slate-800 p-5">
+          <b>Agent-Ops Monitor</b> — Real-time LangGraph tracing via Grafana and custom metrics.
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <!-- Projects (deeper) -->
   <section id="projects" class="py-12 sm:py-16">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
       <h2 class="text-2xl font-bold">Featured Projects</h2>
-      <div class="mt-6 grid md:grid-cols-2 gap-6">
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
-          <h3 class="text-lg font-semibold">Agentic Research Assistant</h3>
-          <p class="mt-2 text-slate-600 dark:text-slate-300">Graph‑augmented RAG with structured outputs, memory, and
-            PDF/URL ingestion. Great for ops runbooks and enterprise docs.</p>
-          <p class="mt-2 text-sm">LangChain • GraphRAG • Neo4j • FAISS</p>
-        </div>
-        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
-          <h3 class="text-lg font-semibold">Astro + Netlify Portfolio</h3>
-          <p class="mt-2 text-slate-600 dark:text-slate-300">Polished personal site with dark‑mode, icon animations, and
-            CI deploys. Content blocks you can remix.</p>
-          <p class="mt-2 text-sm">Astro • Tailwind • Netlify • Shadcn</p>
-        </div>
+      <div id="featured-rotator" class="mt-6 grid md:grid-cols-2 gap-6">
+        <!-- Cards will be injected by JS. Fallback below for no-JS. -->
+        <noscript>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <h3 class="text-lg font-semibold">Agentic Research Assistant</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Graph‑augmented RAG with structured outputs, memory, and PDF/URL ingestion. Great for ops runbooks and enterprise docs.</p>
+            <p class="mt-2 text-sm">LangChain • GraphRAG • Neo4j • FAISS</p>
+          </div>
+          <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6">
+            <h3 class="text-lg font-semibold">Astro + Netlify Portfolio</h3>
+            <p class="mt-2 text-slate-600 dark:text-slate-300">Polished personal site with dark‑mode, icon animations, and CI deploys. Content blocks you can remix.</p>
+            <p class="mt-2 text-sm">Astro • Tailwind • Netlify • Shadcn</p>
+          </div>
+        </noscript>
       </div>
     </div>
   </section>
+  <script>
+    // Featured Projects: dynamic rotator (shows 4 at a time, rotates every 8s)
+    (function(){
+      const projects = [
+        {
+          title: 'Jeeves — Multi‑Agent AI Assistant',
+          desc: 'Personalized AI orchestration with task routing, tools, and local inference. Integrates Google ADK, Vertex AI, and custom RAG.',
+          stack: 'LangGraph • Ollama • Vertex AI • FastAPI • Streamlit'
+        },
+        {
+          title: 'Niche Radar AI',
+          desc: 'E‑commerce intelligence that surfaces trending products with CSV export, one‑click sourcing, and AI ad‑scripts.',
+          stack: 'Python • Streamlit • RapidAPI • FAISS'
+        },
+        {
+          title: 'TradingBot — AI‑Powered Stock Screener',
+          desc: 'Hybrid signals with hourly predictions, Alpaca execution, and Streamlit dashboard for backtests and live trading.',
+          stack: 'PyTorch • alpaca‑py • Backtrader • Streamlit • GCP'
+        },
+        {
+          title: 'Real Estate Deal Screener',
+          desc: 'ARV prediction, ROI math, and shareable insights. Mobile‑first MVP with LLM guidance and MLS parsing.',
+          stack: 'FastAPI • Streamlit • FAISS • Neo4j'
+        },
+        {
+          title: 'Agentic Research Assistant',
+          desc: 'Graph‑augmented RAG with structured outputs, memory, and PDF/URL ingestion. Great for ops runbooks and enterprise docs.',
+          stack: 'LangChain • GraphRAG • Neo4j • FAISS'
+        },
+        {
+          title: 'Astro + Netlify Portfolio',
+          desc: 'Polished personal site with dark‑mode, icon animations, and CI/CD deploys. Content blocks you can remix.',
+          stack: 'Astro • Tailwind • Netlify • Shadcn'
+        }
+      ];
+
+      function shuffle(arr){
+        for (let i = arr.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+      }
+
+      const container = document.getElementById('featured-rotator');
+      if (!container) return;
+
+      const tpl = (p) => `
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-6 transition-opacity duration-300">
+          <h3 class="text-lg font-semibold">${p.title}</h3>
+          <p class="mt-2 text-slate-600 dark:text-slate-300">${p.desc}</p>
+          <p class="mt-2 text-sm">${p.stack}</p>
+        </div>`;
+
+      let order = shuffle(projects.slice());
+      let idx = 0;
+
+      function render(){
+        // Grab next four projects, wrap around as needed
+        const items = [];
+        for (let i = 0; i < 4; i++) {
+          items.push(order[(idx + i) % order.length]);
+        }
+        idx = (idx + 4) % order.length;
+
+        // Fade out current
+        container.classList.add('opacity-0');
+        // After transition, swap content, then fade back in
+        setTimeout(() => {
+          container.innerHTML = items.map(p => tpl(p)).join('');
+          container.classList.remove('opacity-0');
+        }, 200);
+      }
+
+      // Initial styles for fade
+      container.classList.add('transition-opacity','duration-300');
+
+      // First render immediately
+      render();
+
+      // Rotate every 8 seconds
+      const ROTATE_MS = 8000;
+      setInterval(render, ROTATE_MS);
+
+      // Also reshuffle on tab visibility regain to keep it fresh
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) {
+          order = shuffle(projects.slice());
+          idx = 0;
+          render();
+        }
+      });
+    })();
+  </script>
 
   <!-- Tech Stack -->
   <section id="stack" class="py-8 sm:py-12 border-t border-slate-200 dark:border-slate-800">
@@ -246,20 +367,26 @@
         <ul class="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3 text-slate-700 dark:text-slate-300">
           <!-- AI & Data -->
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🤖 Self-hosted LLMs (Ollama, vLLM)</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🧠 Vertex AI &amp; Google ADK</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🧩 LangChain, Agentic AI, RAG</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🕸️ LangGraph &amp; CrewAI</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">📊 Streamlit Dashboards</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🔎 Vector DBs (Pinecone, FAISS, Weaviate)</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">📈 Data & BI: BigQuery, Grafana, ELK</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🔭 Observability: Prometheus, Grafana, OpenTelemetry</li>
 
           <!-- Backend & Infra -->
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">☕ Java 8-21, Spring Boot / Spring MVC</li>
-          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">📦 Microservices & APIs (REST, gRPC, Pub/Sub)</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">📦 Microservices &amp; APIs (REST, gRPC, Pub/Sub)</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">⚡ Realtime APIs (WebSocket, SSE, WebRTC)</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🐳 Docker, Kubernetes, PCF</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">☁️ Cloud: GCP, AWS, Azure</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🧰 Infra as Code: Terraform &amp; Ansible</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🛡️ IAM & Security (OAuth2, STRIDE, threat modeling)</li>
 
           <!-- DevOps & Process -->
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🚀 CI/CD: GitHub Actions, Jenkins, Concourse</li>
+          <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🐳 Docker multi-stage builds &amp; GitHub Actions CD</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">🧪 TDD & BDD (JUnit, Mockito, Cucumber)</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">📐 Quality: SonarQube, JaCoCo, code coverage</li>
           <li class="rounded-lg bg-slate-50 dark:bg-slate-800 px-4 py-3">⚡ Automation everywhere (Infra as Code: Terraform)</li>
