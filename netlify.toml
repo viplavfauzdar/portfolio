@@ -1,8 +1,8 @@
 [functions]
   directory = "netlify/functions"
 
-[dev]
-  publish = "."
+[build]
+  publish = "dist"
 
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "TO_EMAIL"
