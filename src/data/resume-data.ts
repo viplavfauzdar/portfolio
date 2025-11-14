@@ -25,6 +25,8 @@ export const heroData = {
   subtitle: "25+ Years Building Secure, Scalable Enterprise Systems",
   tagline: "Specializing in AI-Powered Solutions, Cloud-Native Architecture & DevSecOps",
   cta: "View My Work",
+  email: "viplav.fauzdar@gmail.com",
+  phone: "678-462-4453",
   location: "Atlanta, GA",
   socials: {
     linkedin: "https://linkedin.com/in/viplavfauzdar",
@@ -165,7 +167,7 @@ export const projectsData: Project[] = [
 export const contactData = {
   email: "viplav.fauzdar@gmail.com",
   phone: "678-462-4453",
-  location: "Decatur, GA",
+  location: "Atlanta, GA",
   availability: "Available for AI/ML & DevSecOps Consulting",
   socials: heroData.socials
 };
