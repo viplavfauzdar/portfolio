@@ -1,10 +1,23 @@
 {
-  "name": "portfolio",
-  "version": "1.0.0",
-  "private": true,
+  "name": "viplav-portfolio",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
   "dependencies": {
-    "nodemailer": "^6.9.13"
+    "@astrojs/react": "^3.0.9",
+    "@astrojs/tailwind": "^5.1.0",
+    "@types/react": "^18.2.46",
+    "@types/react-dom": "^18.2.18",
+    "astro": "^4.0.9",
+    "nodemailer": "^7.0.10",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.5.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.3.3"
   }
 }

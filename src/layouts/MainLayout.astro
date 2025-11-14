@@ -1,0 +1,43 @@
+---
+import { ViewTransitions } from 'astro:transitions';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="author" content="Viplav Fauzdar" />
+    <meta name="keywords" content="AI Engineer, DevSecOps, Java, Spring Boot, Cloud Architecture" />
+    <title>{title}</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- View Transitions -->
+    <ViewTransitions />
+    
+    <!-- SEO -->
+    <link rel="canonical" href="https://viplavfauzdar.dev" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://viplavfauzdar.dev" />
+    <meta name="twitter:card" content="summary_large_card" />
+  </head>
+  
+  <body class="bg-slate-900 text-slate-100 antialiased">
+    <slot />
+  </body>
+</html>
