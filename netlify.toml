@@ -1,9 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
 [functions]
   directory = "netlify/functions"
 
-[dev]
-  publish = "dist"
-
 [build.environment]
   SECRETS_SCAN_OMIT_KEYS = "TO_EMAIL"
-  
