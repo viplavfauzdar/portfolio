@@ -10,14 +10,15 @@ const Footer: React.FC = () => {
         <div className="flex flex-col md:flex-row justify-between items-center gap-4">
           <div className="text-slate-400">
             <p className="flex items-center justify-center gap-1">
-              © {currentYear} Viplav Fauzdar. Built with <FaHeart className="text-red-500" /> using Astro & React
+              © {currentYear} Viplav Fauzdar
+              {/* Built with <FaHeart className="text-red-500" /> using Astro & React */}
             </p>
           </div>
           <div className="text-slate-500 text-sm">
             <p>25+ Years of Innovation | Java 8-21 | AI/ML | Cloud-Native | DevSecOps</p>
           </div>
           <div className="text-slate-500 text-sm">
-            <p>AWS Certified Solutions Architect (Expected Oct 2025)</p>
+            <p>AWS Certified Solutions Architect (Expected Jan 2026)</p>
           </div>
         </div>
       </div>

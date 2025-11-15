@@ -122,6 +122,75 @@ export const experienceData: Experience[] = [
     ],
     tech: ["Java/J2EE", "Spring", "PCF", "Angular", "Node.js", "OAuth2"],
     impact: "Migrated 30+ applications"
+  },
+  {
+    title: "Architect & Engineer",
+    company: "Big Learners",
+    location: "Atlanta, GA",
+    period: "Aug 2019 – Apr 2020",
+    bullets: [
+      "Migrated educational platform from legacy LAMP stack to Google Cloud Platform",
+      "Re-architected backend using Java, Spring Boot, and REST APIs",
+      "Deployed to GCP App Engine with Cloud SQL for managed DB services",
+      "Improved scalability and maintainability for K–5 student usage"
+    ],
+    tech: ["Java", "Spring Boot", "GCP", "App Engine", "Cloud SQL"],
+    impact: "Modernized learning platform used by K–5 educators and students"
+  },
+  {
+    title: "DevOps Engineer",
+    company: "Zimidy",
+    location: "Atlanta, GA",
+    period: "May 2019 – Jul 2019",
+    bullets: [
+      "Supported remote team deploying Spring Boot + React app to GCP",
+      "Managed containerized deployments with Docker and GCP Compute Engine",
+      "Resolved Spring Boot DevTools live-reload issues in remote environments",
+      "Published internal blog documenting remote live-reload setup"
+    ],
+    tech: ["Spring Boot", "React", "Docker", "GCP", "Neo4j"],
+    impact: "Streamlined remote development workflow for distributed team"
+  },
+  {
+    title: "Architect",
+    company: "Finance Georgia",
+    location: "Atlanta, GA",
+    period: "Jul 2013 – Jan 2014",
+    bullets: [
+      "Designed and built crowdfunding platform aligned with Invest Georgia Exemption",
+      "Developed full-stack app with Spring MVC, Jersey, Hibernate, MySQL",
+      "Implemented responsive frontend with Bootstrap, HTML5, CSS, jQuery",
+      "Deployed to OpenShift PaaS using Apache Tomcat"
+    ],
+    tech: ["Java", "Spring MVC", "Hibernate", "MySQL", "OpenShift"],
+    impact: "Delivered Georgia-focused investment portal for local businesses"
+  },
+  {
+    title: "Principal Consultant",
+    company: "Avaya",
+    location: "Atlanta, GA",
+    period: "Oct 2000 – Jul 2013",
+    bullets: [
+      "Led design and development of BI solutions for Operational Analyst and Interaction Center platforms",
+      "Built cradle-to-grave reporting for Avaya CMS integrating IVR and CRM data",
+      "Developed CTI applications with JTAPI, GWT for federal and educational institutions",
+      "Built Android apps for call monitoring with Avaya Enablement Server (AES)",
+      "Delivered telecom BI dashboards with Hibernate, BIRT, SSIS, MSSQL"
+    ],
+    tech: ["Java", "J2EE", "JTAPI", "GWT", "Android", "Hibernate", "BIRT", "SSIS"],
+    impact: "Supported global Fortune 1000 clients with robust telecom and analytics systems"
+  },
+  {
+    title: "Senior Consultant",
+    company: "Lucent Technologies",
+    location: "Atlanta, GA",
+    period: "May 2000 – Oct 2000",
+    bullets: [
+      "Built Java-based CTI solution for U.S. government agency",
+      "Supported legacy system modernization and voice application integration"
+    ],
+    tech: ["Java", "CTI"],
+    impact: "Delivered critical telephony solution during Lucent → Avaya transition"
   }
 ];
 

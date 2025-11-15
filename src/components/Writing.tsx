@@ -66,7 +66,9 @@ const summarize = (value: string, words = 26) => {
   return `${parts.slice(0, words).join(' ')}…`;
 };
 
-const shapeMediumPost = (item: MediumItem): MediumPost => ({
+const ICON_PALETTE = ['🧠', '🚀', '📈', '🛠️', '📝', '⚙️'];
+
+const shapeMediumPost = (item: MediumItem, index: number): MediumPost => ({
   title: item.title,
   link: item.link,
   summary: summarize(item.description),
@@ -75,7 +77,7 @@ const shapeMediumPost = (item: MediumItem): MediumPost => ({
     day: 'numeric',
     year: 'numeric',
   }),
-  icon: item.categories && item.categories.length > 0 ? '📝' : '✍️',
+  icon: ICON_PALETTE[index % ICON_PALETTE.length],
 });
 
 const Writing = () => {
@@ -90,7 +92,9 @@ const Writing = () => {
         if (!response.ok) throw new Error('Unable to fetch Medium feed.');
         const data = await response.json();
         if (!data?.items) throw new Error('Invalid Medium response.');
-        const list = (data.items as MediumItem[]).slice(0, 6).map(shapeMediumPost);
+        const list = (data.items as MediumItem[])
+          .slice(0, 6)
+          .map((item, index) => shapeMediumPost(item, index));
         if (!ignore) {
           setPosts(list);
           setStatus('ready');
