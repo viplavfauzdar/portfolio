@@ -44,11 +44,49 @@ export const aboutData = {
 export const skillsData = {
   languages: ["Java (8-21)", "Python", "TypeScript", "JavaScript (ES6+)", "Node.js"],
   frameworks: ["Spring Boot", "React", "Angular", "FastAPI", "Flask"],
+  architecture: ["Microservices", "Event-Driven", "CQRS", "Realtime APIs", "API Gateways", "Resilience Patterns"],
   cloud: ["AWS", "GCP", "Azure", "Kubernetes", "Terraform", "Docker"],
   security: ["DevSecOps", "SAST/SCA/DAST", "OAuth2/JWT", "STRIDE Threat Modeling", "AI Security"],
   ai_ml: ["LangChain", "RAG", "PyTorch", "TensorFlow", "Ollama", "Hugging Face"],
   databases: ["PostgreSQL", "MySQL", "Spanner", "BigQuery", "MongoDB", "Redis"],
   tools: ["GitHub Actions", "Jenkins", "Vault", "Grafana", "Prometheus"]
+};
+
+export const techStackData = {
+  title: "⚙️ Tech Stack & Tools",
+  experienceHighlight: "25+ years building enterprise systems",
+  approachHighlight: "boring-reliable over hype",
+  summary: "I ship small, iterate fast, and automate everything — blending enterprise-grade discipline with startup agility.",
+  principles: [
+    "Ship small, iterate fast",
+    "Automate everything",
+    "Enterprise-grade reliability",
+    "Security-first AI delivery",
+    "Product-focused outcomes"
+  ],
+  stack: [
+    { emoji: "🤖", category: "AI & Data", text: "Self-hosted LLMs (Ollama, vLLM)" },
+    { emoji: "🧠", category: "AI & Data", text: "Vertex AI & Google ADK" },
+    { emoji: "🧩", category: "AI & Data", text: "LangChain, Agentic AI, RAG" },
+    { emoji: "🕸️", category: "AI & Data", text: "LangGraph & CrewAI" },
+    { emoji: "📊", category: "AI & Data", text: "Streamlit Dashboards" },
+    { emoji: "🔎", category: "AI & Data", text: "Vector DBs (Pinecone, FAISS, Weaviate)" },
+    { emoji: "📈", category: "AI & Data", text: "Data & BI: BigQuery, Grafana, ELK" },
+    { emoji: "🔭", category: "AI & Data", text: "Observability: Prometheus, Grafana, OpenTelemetry" },
+    { emoji: "☕", category: "Backend & Infra", text: "Java 8-21, Spring Boot / Spring MVC" },
+    { emoji: "📦", category: "Backend & Infra", text: "Microservices & APIs (REST, gRPC, Pub/Sub)" },
+    { emoji: "⚡", category: "Backend & Infra", text: "Realtime APIs (WebSocket, SSE, WebRTC)" },
+    { emoji: "🐳", category: "Backend & Infra", text: "Docker, Kubernetes, PCF" },
+    { emoji: "☁️", category: "Backend & Infra", text: "Cloud: GCP, AWS, Azure" },
+    { emoji: "🧰", category: "Backend & Infra", text: "Infra as Code: Terraform & Ansible" },
+    { emoji: "🛡️", category: "Backend & Infra", text: "IAM & Security (OAuth2, STRIDE, threat modeling)" },
+    { emoji: "🚀", category: "DevOps & Process", text: "CI/CD: GitHub Actions, Jenkins, Concourse" },
+    { emoji: "🐙", category: "DevOps & Process", text: "Docker multi-stage builds & GitHub Actions CD" },
+    { emoji: "🧪", category: "DevOps & Process", text: "TDD & BDD (JUnit, Mockito, Cucumber)" },
+    { emoji: "📐", category: "DevOps & Process", text: "Quality: SonarQube, JaCoCo, code coverage" },
+    { emoji: "⚙️", category: "DevOps & Process", text: "Automation everywhere (Infra as Code: Terraform)" },
+    { emoji: "🌀", category: "DevOps & Process", text: "Agile XP & Product-driven development" }
+  ]
 };
 
 export const experienceData: Experience[] = [

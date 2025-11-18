@@ -1,10 +1,11 @@
 import React, { useState, useMemo } from 'react';
 import { skillsData } from '../data/resume-data';
-import { FaSearch, FaShieldAlt, FaCloud, FaRobot, FaDatabase, FaTools, FaCode, FaLayerGroup } from 'react-icons/fa';
+import { FaSearch, FaShieldAlt, FaCloud, FaRobot, FaDatabase, FaTools, FaCode, FaLayerGroup, FaSitemap } from 'react-icons/fa';
 
 const categoryIcons = {
   languages: FaCode,
   frameworks: FaLayerGroup,
+  architecture: FaSitemap,
   cloud: FaCloud,
   security: FaShieldAlt,
   ai_ml: FaRobot,
@@ -32,6 +33,7 @@ const Skills: React.FC = () => {
   const categoryColors: Record<string, string> = {
     languages: 'bg-red-500',
     frameworks: 'bg-blue-500',
+    architecture: 'bg-orange-500',
     cloud: 'bg-green-500',
     security: 'bg-purple-500',
     ai_ml: 'bg-pink-500',

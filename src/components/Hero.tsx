@@ -19,6 +19,16 @@ const Typewriter: React.FC<{ text: string; speed?: number }> = ({ text, speed = 
   return <span>{displayText}</span>;
 };
 
+const SECTION_LINKS = [
+  { href: '#about', label: 'About' },
+  { href: '#skills', label: 'Skills' },
+  { href: '#stack', label: 'Tech Stack' },
+  { href: '#experience', label: 'Experience' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#writing', label: 'Writing' },
+  { href: '#contact', label: 'Contact' },
+];
+
 const Hero: React.FC = () => {
   const [showScrollIndicator, setShowScrollIndicator] = useState(true);
 
@@ -67,7 +77,7 @@ const Hero: React.FC = () => {
             href="#writing"
             className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
           >
-            Blog
+            Writing
           </a>
           <a
             href="#contact"
@@ -101,14 +111,27 @@ const Hero: React.FC = () => {
           </a>
         </div>
 
-        {showScrollIndicator && (
-          <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-            <div className="w-6 h-10 border-2 border-slate-400 rounded-full flex justify-center">
-              <div className="w-1 h-3 bg-slate-400 rounded-full mt-2 animate-pulse"></div>
-            </div>
-          </div>
-        )}
+        <div className="mt-10 flex flex-wrap justify-center gap-3 text-xs md:text-sm uppercase tracking-wide">
+          {SECTION_LINKS.map((section) => (
+            <a
+              key={section.href}
+              href={section.href}
+              className="px-3 py-2 border border-slate-600 text-slate-200 rounded-full hover:border-blue-500 hover:text-white transition-colors"
+            >
+              {section.label}
+            </a>
+          ))}
+        </div>
+
       </div>
+
+      {showScrollIndicator && (
+        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 transform animate-bounce">
+          <div className="w-6 h-10 border-2 border-slate-400 rounded-full flex justify-center">
+            <div className="w-1 h-3 bg-slate-400 rounded-full mt-2 animate-pulse"></div>
+          </div>
+        </div>
+      )}
     </section>
   );
 };
