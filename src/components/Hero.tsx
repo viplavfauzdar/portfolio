@@ -80,6 +80,12 @@ const Hero: React.FC = () => {
             Writing
           </a>
           <a
+            href="#experience"
+            className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
+          >
+            Experience
+          </a>
+          <a
             href="#contact"
             className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
           >
