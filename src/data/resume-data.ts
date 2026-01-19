@@ -1,3 +1,5 @@
+// src/data/resume-data.ts
+
 export interface Experience {
   title: string;
   company: string;
@@ -27,11 +29,11 @@ export const heroData = {
   cta: "View My Work",
   email: "viplav.fauzdar@gmail.com",
   phone: "678-462-4453",
-  location: "Atlanta, GA",
+  location: "Decatur, GA",
   socials: {
     linkedin: "https://linkedin.com/in/viplavfauzdar",
     github: "https://github.com/viplavfauzdar",
-    medium: "https://medium.com/@viplav.fauzdar",
+    medium: "https://medium.com/@viplavfauzdar",
   }
 };
 
@@ -43,53 +45,113 @@ export const aboutData = {
 
 export const skillsData = {
   languages: ["Java (8-21)", "Python", "TypeScript", "JavaScript (ES6+)", "Node.js"],
-  frameworks: ["Spring Boot", "React", "Angular", "FastAPI", "Flask"],
-  architecture: ["Microservices", "Event-Driven", "CQRS", "Realtime APIs", "API Gateways", "Resilience Patterns"],
-  cloud: ["AWS", "GCP", "Azure", "Kubernetes", "Terraform", "Docker"],
+  frameworks: [
+    "Spring Boot", 
+    "Spring Integration", 
+    "Spring AOP", 
+    "React", 
+    "Angular", 
+    "FastAPI", 
+    "Flask", 
+    "gRPC", 
+    "Protocol Buffers"
+  ],
+  cloud: [
+    "AWS", 
+    "GCP", 
+    "Azure", 
+    "Kubernetes", 
+    "Terraform", 
+    "Docker", 
+    "Helm", 
+    "Docker Compose"
+  ],
   security: ["DevSecOps", "SAST/SCA/DAST", "OAuth2/JWT", "STRIDE Threat Modeling", "AI Security"],
   ai_ml: ["LangChain", "RAG", "PyTorch", "TensorFlow", "Ollama", "Hugging Face"],
-  databases: ["PostgreSQL", "MySQL", "Spanner", "BigQuery", "MongoDB", "Redis"],
-  tools: ["GitHub Actions", "Jenkins", "Vault", "Grafana", "Prometheus"]
+  databases: [
+    "PostgreSQL", 
+    "MySQL", 
+    "Spanner", 
+    "BigQuery", 
+    "MongoDB", 
+    "Redis", 
+    "Apache Cassandra"
+  ],
+  tools: [
+    "GitHub Actions", 
+    "Jenkins", 
+    "Vault", 
+    "Grafana", 
+    "Prometheus", 
+    "Micrometer", 
+    "Gradle", 
+    "Caffeine", 
+    "Testcontainers", 
+    "PIT Mutation Testing"
+  ],
+  testing: ["JUnit 5", "Mockito", "Cucumber", "JaCoCo", "BDD/TDD"]
 };
 
 export const techStackData = {
-  title: "⚙️ Tech Stack & Tools",
-  experienceHighlight: "25+ years building enterprise systems",
-  approachHighlight: "boring-reliable over hype",
-  summary: "I ship small, iterate fast, and automate everything — blending enterprise-grade discipline with startup agility.",
+  title: "Tech Stack",
+  experienceHighlight: "25+ years of enterprise delivery",
+  approachHighlight: "pragmatic architecture choices over trend chasing",
+  summary:
+    "I build durable platforms with clear trade-offs, biasing for security, observability, and performance at scale.",
   principles: [
-    "Ship small, iterate fast",
-    "Automate everything",
-    "Enterprise-grade reliability",
-    "Security-first AI delivery",
-    "Product-focused outcomes"
+    "Security by default",
+    "Clear ownership",
+    "Operational simplicity",
+    "Measured performance",
+    "Automation first"
   ],
   stack: [
-    { emoji: "🤖", category: "AI & Data", text: "Self-hosted LLMs (Ollama, vLLM)" },
-    { emoji: "🧠", category: "AI & Data", text: "Vertex AI & Google ADK" },
-    { emoji: "🧩", category: "AI & Data", text: "LangChain, Agentic AI, RAG" },
-    { emoji: "🕸️", category: "AI & Data", text: "LangGraph & CrewAI" },
-    { emoji: "📊", category: "AI & Data", text: "Streamlit Dashboards" },
-    { emoji: "🔎", category: "AI & Data", text: "Vector DBs (Pinecone, FAISS, Weaviate)" },
-    { emoji: "📈", category: "AI & Data", text: "Data & BI: BigQuery, Grafana, ELK" },
-    { emoji: "🔭", category: "AI & Data", text: "Observability: Prometheus, Grafana, OpenTelemetry" },
-    { emoji: "☕", category: "Backend & Infra", text: "Java 8-21, Spring Boot / Spring MVC" },
-    { emoji: "📦", category: "Backend & Infra", text: "Microservices & APIs (REST, gRPC, Pub/Sub)" },
-    { emoji: "⚡", category: "Backend & Infra", text: "Realtime APIs (WebSocket, SSE, WebRTC)" },
-    { emoji: "🐳", category: "Backend & Infra", text: "Docker, Kubernetes, PCF" },
-    { emoji: "☁️", category: "Backend & Infra", text: "Cloud: GCP, AWS, Azure" },
-    { emoji: "🧰", category: "Backend & Infra", text: "Infra as Code: Terraform & Ansible" },
-    { emoji: "🛡️", category: "Backend & Infra", text: "IAM & Security (OAuth2, STRIDE, threat modeling)" },
-    { emoji: "🚀", category: "DevOps & Process", text: "CI/CD: GitHub Actions, Jenkins, Concourse" },
-    { emoji: "🐙", category: "DevOps & Process", text: "Docker multi-stage builds & GitHub Actions CD" },
-    { emoji: "🧪", category: "DevOps & Process", text: "TDD & BDD (JUnit, Mockito, Cucumber)" },
-    { emoji: "📐", category: "DevOps & Process", text: "Quality: SonarQube, JaCoCo, code coverage" },
-    { emoji: "⚙️", category: "DevOps & Process", text: "Automation everywhere (Infra as Code: Terraform)" },
-    { emoji: "🌀", category: "DevOps & Process", text: "Agile XP & Product-driven development" }
+    { category: "Languages", text: "Java (8-21), TypeScript, Python", emoji: "🧠" },
+    { category: "Frameworks", text: "Spring Boot, React, FastAPI", emoji: "🧩" },
+    { category: "Cloud", text: "AWS, GCP, Azure, Kubernetes", emoji: "☁️" },
+    { category: "Data", text: "PostgreSQL, BigQuery, Cassandra", emoji: "🗄️" },
+    { category: "AI/ML", text: "LangChain, RAG, PyTorch, Ollama", emoji: "🤖" },
+    { category: "DevSecOps", text: "GitHub Actions, Terraform, SAST/DAST", emoji: "🔒" }
   ]
 };
 
 export const experienceData: Experience[] = [
+  {
+    title: "Senior Software Engineer (Contractor)",
+    company: "The Home Depot SFO",
+    location: "Atlanta, GA",
+    period: "Oct 2025 – Present",
+    bullets: [
+      "Platform ownership of 7+ production microservices (cache-manager, streaming, bulk-processor, data-loader, cassandra-client, integration-tests, commons-workflows) serving HD Supply Chain",
+      "Designed cloud-native backend with Java 21/17, Spring Boot, Spring Integration, and AOP; implemented high-performance data access with Apache Cassandra (DataStax Driver/Mapper) and Caffeine caching with Micrometer observability",
+      "Built event-driven architecture using GCP Pub/Sub, gRPC, and Protocol Buffers for real-time message processing, transforming data streams and publishing to BigQuery for downstream analytics",
+      "Enforced TDD/BDD with JUnit 5, Mockito, Testcontainers, and Cucumber; maintained 85%+ coverage with JaCoCo, PIT mutation testing, SonarQube quality gates in GitHub Actions CI/CD",
+      "Containerized microservices with Docker, deployed via Kubernetes and Helm charts; practiced Agile XP with paired programming, feature flags, and incremental delivery in enterprise environment"
+    ],
+    tech: [
+      "Java 21/17", 
+      "Spring Boot", 
+      "Spring Integration", 
+      "Spring AOP", 
+      "Apache Cassandra", 
+      "Caffeine", 
+      "Micrometer",
+      "GCP Pub/Sub", 
+      "gRPC", 
+      "Protocol Buffers", 
+      "BigQuery", 
+      "JUnit 5", 
+      "Testcontainers", 
+      "Cucumber", 
+      "JaCoCo", 
+      "PIT", 
+      "Gradle", 
+      "Docker", 
+      "Kubernetes", 
+      "Helm"
+    ],
+    impact: "Owning 7+ critical microservices with 99.9% uptime"
+  },
   {
     title: "AI Engineer – Independent Consultant",
     company: "Self-Employed",
@@ -160,75 +222,6 @@ export const experienceData: Experience[] = [
     ],
     tech: ["Java/J2EE", "Spring", "PCF", "Angular", "Node.js", "OAuth2"],
     impact: "Migrated 30+ applications"
-  },
-  {
-    title: "Architect & Engineer",
-    company: "Big Learners",
-    location: "Atlanta, GA",
-    period: "Aug 2019 – Apr 2020",
-    bullets: [
-      "Migrated educational platform from legacy LAMP stack to Google Cloud Platform",
-      "Re-architected backend using Java, Spring Boot, and REST APIs",
-      "Deployed to GCP App Engine with Cloud SQL for managed DB services",
-      "Improved scalability and maintainability for K–5 student usage"
-    ],
-    tech: ["Java", "Spring Boot", "GCP", "App Engine", "Cloud SQL"],
-    impact: "Modernized learning platform used by K–5 educators and students"
-  },
-  {
-    title: "DevOps Engineer",
-    company: "Zimidy",
-    location: "Atlanta, GA",
-    period: "May 2019 – Jul 2019",
-    bullets: [
-      "Supported remote team deploying Spring Boot + React app to GCP",
-      "Managed containerized deployments with Docker and GCP Compute Engine",
-      "Resolved Spring Boot DevTools live-reload issues in remote environments",
-      "Published internal blog documenting remote live-reload setup"
-    ],
-    tech: ["Spring Boot", "React", "Docker", "GCP", "Neo4j"],
-    impact: "Streamlined remote development workflow for distributed team"
-  },
-  {
-    title: "Architect",
-    company: "Finance Georgia",
-    location: "Atlanta, GA",
-    period: "Jul 2013 – Jan 2014",
-    bullets: [
-      "Designed and built crowdfunding platform aligned with Invest Georgia Exemption",
-      "Developed full-stack app with Spring MVC, Jersey, Hibernate, MySQL",
-      "Implemented responsive frontend with Bootstrap, HTML5, CSS, jQuery",
-      "Deployed to OpenShift PaaS using Apache Tomcat"
-    ],
-    tech: ["Java", "Spring MVC", "Hibernate", "MySQL", "OpenShift"],
-    impact: "Delivered Georgia-focused investment portal for local businesses"
-  },
-  {
-    title: "Principal Consultant",
-    company: "Avaya",
-    location: "Atlanta, GA",
-    period: "Oct 2000 – Jul 2013",
-    bullets: [
-      "Led design and development of BI solutions for Operational Analyst and Interaction Center platforms",
-      "Built cradle-to-grave reporting for Avaya CMS integrating IVR and CRM data",
-      "Developed CTI applications with JTAPI, GWT for federal and educational institutions",
-      "Built Android apps for call monitoring with Avaya Enablement Server (AES)",
-      "Delivered telecom BI dashboards with Hibernate, BIRT, SSIS, MSSQL"
-    ],
-    tech: ["Java", "J2EE", "JTAPI", "GWT", "Android", "Hibernate", "BIRT", "SSIS"],
-    impact: "Supported global Fortune 1000 clients with robust telecom and analytics systems"
-  },
-  {
-    title: "Senior Consultant",
-    company: "Lucent Technologies",
-    location: "Atlanta, GA",
-    period: "May 2000 – Oct 2000",
-    bullets: [
-      "Built Java-based CTI solution for U.S. government agency",
-      "Supported legacy system modernization and voice application integration"
-    ],
-    tech: ["Java", "CTI"],
-    impact: "Delivered critical telephony solution during Lucent → Avaya transition"
   }
 ];
 
@@ -271,10 +264,18 @@ export const projectsData: Project[] = [
   }
 ];
 
+export const innovationHighlights = [
+  { year: "2024", title: "AI-Powered CI/CD Security", description: "First to integrate LLM-based threat modeling into GitHub Actions" },
+  { year: "2004", title: "Live TV Streaming Server", description: "Built pre-YouTube era streaming infrastructure using Java media frameworks" },
+  { year: "2003", title: "Neighborhood Wi-Fi Sharing", description: "Created community hotspot network pre-commercial Wi-Fi sharing" },
+  { year: "2001", title: "Peer-to-Peer File Sharing", description: "Java-based decentralized Napster alternative with distributed indexing" },
+  { year: "1999", title: "Online Food Ordering System", description: "Web-based restaurant ordering before the concept became mainstream" }
+];
+
 export const contactData = {
   email: "viplav.fauzdar@gmail.com",
   phone: "678-462-4453",
-  location: "Atlanta, GA",
+  location: "Decatur, GA",
   availability: "Available for AI/ML & DevSecOps Consulting",
   socials: heroData.socials
 };
