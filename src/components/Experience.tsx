@@ -3,7 +3,7 @@ import { experienceData } from '../data/resume-data';
 import { FaBriefcase, FaCalendar, FaMapMarkerAlt } from 'react-icons/fa';
 
 const Experience: React.FC = () => {
-  const [expandedExperience, setExpandedExperience] = useState<string | null>(null);
+  const [expandedExperience, setExpandedExperience] = useState<number | null>(null);
 
   return (
     <section id="experience" className="section-padding bg-slate-800">
@@ -15,11 +15,11 @@ const Experience: React.FC = () => {
           <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gradient-to-b from-blue-500 to-purple-600"></div>
 
           {experienceData.map((exp, index) => {
-            const isExpanded = expandedExperience === exp.title;
+            const isExpanded = expandedExperience === index;
             const isLeft = index % 2 === 0;
 
             return (
-              <div key={exp.title} className="relative mb-12">
+              <div key={`${exp.title}-${exp.company}-${exp.period}-${index}`} className="relative mb-12">
                 {/* Timeline dot */}
                 <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-4 h-4 bg-blue-500 rounded-full border-4 border-slate-800 z-10"></div>
 
@@ -28,7 +28,7 @@ const Experience: React.FC = () => {
                   className={`bg-slate-700 p-6 rounded-lg shadow-xl card-hover md:w-5/12 text-left ${
                     isLeft ? 'md:mr-auto' : 'md:ml-auto'
                   } transition-all duration-300`}
-                  onClick={() => setExpandedExperience(isExpanded ? null : exp.title)}
+                  onClick={() => setExpandedExperience(isExpanded ? null : index)}
                 >
                   <div className="flex items-start justify-between mb-3">
                     <div>
@@ -77,7 +77,7 @@ const Experience: React.FC = () => {
                       className="text-blue-400 hover:text-blue-300 text-sm font-semibold"
                       onClick={(e) => {
                         e.stopPropagation();
-                        setExpandedExperience(isExpanded ? null : exp.title);
+                        setExpandedExperience(isExpanded ? null : index);
                       }}
                     >
                       {isExpanded ? 'Show Less ↑' : 'Show More →'}
