@@ -18,7 +18,9 @@ const Footer: React.FC = () => {
             <p>25+ Years of Innovation | Java 8-21 | AI/ML | Cloud-Native | DevSecOps</p>
           </div>
           <div className="text-slate-500 text-sm">
-            <p>AWS Certified Solutions Architect (Expected Jan 2026)</p>
+            <a href="https://aisecops.net" className="hover:text-blue-400 transition-colors">
+              aisecops.net
+            </a>
           </div>
         </div>
       </div>

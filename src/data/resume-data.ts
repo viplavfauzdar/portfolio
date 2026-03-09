@@ -23,10 +23,11 @@ export interface Project {
 
 export const heroData = {
   name: "Viplav Fauzdar",
-  title: "IT Architect & Senior Software Engineer",
-  subtitle: "25+ Years Building Secure, Scalable Enterprise Systems",
-  tagline: "Specializing in AI-Powered Solutions, Cloud-Native Architecture & DevSecOps",
-  cta: "View My Work",
+  title: "Building AISecOps — Security for Agentic AI",
+  subtitle: "Defining the security discipline for AI agents, autonomous systems, and agentic workflows.",
+  tagline: "25+ years of enterprise architecture. Now applied to the hardest problem in AI.",
+  cta: "Explore AISecOps",
+  ctaLink: "https://aisecops.net",
   email: "viplav@fauzdar.com",
   phone: "‪706-642-0415",
   location: "Decatur, GA",
@@ -34,6 +35,7 @@ export const heroData = {
     linkedin: "https://linkedin.com/in/viplavfauzdar",
     github: "https://github.com/viplavfauzdar",
     medium: "https://medium.com/@viplavfauzdar",
+    aisecops: "https://aisecops.net",
   }
 };
 
@@ -298,48 +300,35 @@ export const projectsData: Project[] = [
     description:
       "Cross-modal Retrieval-Augmented Generation platform supporting documents, audio, and video with transcription, embeddings, and semantic search via interactive UI.",
     tech: ["Retrieval-Augmented Generation", "Vector Database", "Whisper", "Streamlit", "ChromaDB"],
-    links: {
-      github: "#",
-      demo: "#",
-    },
+    links: {},
   },
   {
     title: "AI Stock Trading Bot",
     description:
       "End-to-end trading system featuring backtesting, live data streaming, predictive modeling with PyTorch, and dashboard-driven strategy orchestration.",
     tech: ["Trading Automation", "Backtesting", "PyTorch", "Market Data APIs", "Streamlit Dashboard"],
-    links: {
-      github: "#",
-    },
+    links: {},
   },
   {
     title: "Smart Garage Edge Controller",
     description:
       "Secure edge-based IoT controller built on Raspberry Pi demonstrating authenticated device orchestration, command validation, and safe physical actuation patterns.",
     tech: ["Edge Computing", "Secure IoT", "API Security", "Device Orchestration", "Raspberry Pi"],
-    links: {
-      github: "#",
-    },
+    links: {},
   },
   {
     title: "AI Threat Modeling CI Pipeline",
     description:
       "Automated STRIDE-based threat modeling embedded into CI pipelines. Generates structured Markdown risk reports directly from pull request diffs using Large Language Models.",
     tech: ["STRIDE", "GitHub Actions", "OpenAI API", "Secure SDLC", "CI/CD Automation"],
-    links: {
-      github: "#",
-      article: "#",
-    },
+    links: {},
   },
   {
     title: "Semantic Log Intelligence Engine",
     description:
       "Natural-language powered log investigation system integrating LangChain with local Large Language Models and Elastic stack for accelerated root cause analysis.",
     tech: ["LangChain", "Ollama", "Elasticsearch", "Logstash", "Kibana"],
-    links: {
-      github: "#",
-      demo: "#",
-    },
+    links: {},
   }
 ];
 
