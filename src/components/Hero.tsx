@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { FaGithub, FaLinkedin, FaMedium, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaMedium, FaEnvelope, FaPhone, FaMapMarkerAlt, FaShieldAlt } from 'react-icons/fa';
 import { heroData } from '../data/resume-data';
 
 const Typewriter: React.FC<{ text: string; speed?: number }> = ({ text, speed = 50 }) => {
@@ -58,32 +58,55 @@ const Hero: React.FC = () => {
           <Typewriter text={heroData.title} speed={60} />
         </div>
         
-        <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-8">
+        <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto mb-4">
           {heroData.subtitle}
         </p>
         
-        <p className="text-md md:text-lg text-slate-400 max-w-2xl mx-auto mb-12">
+        <p className="text-md md:text-lg text-slate-400 max-w-2xl mx-auto mb-8">
           {heroData.tagline}
         </p>
 
+        {/* AISecOps Featured Banner */}
+        <div className="max-w-2xl mx-auto mb-10 border border-blue-500/40 bg-blue-900/20 rounded-xl px-6 py-4 flex flex-col md:flex-row items-center gap-4">
+          <div className="flex items-center gap-3">
+            <FaShieldAlt className="text-blue-400 text-2xl flex-shrink-0" />
+            <div className="text-left">
+              <p className="text-white font-semibold text-sm uppercase tracking-wide">Current Project</p>
+              <p className="text-slate-300 text-sm mt-0.5">
+                Building <a href="https://aisecops.net" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 font-semibold">AISecOps</a> — the open security specification and runtime interceptor for agentic AI systems.
+              </p>
+            </div>
+          </div>
+          <a
+            href="https://aisecops.net/whitepaper"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex-shrink-0 bg-blue-600 hover:bg-blue-500 text-white text-sm px-4 py-2 rounded-lg font-semibold transition-all duration-300 whitespace-nowrap"
+          >
+            View Spec →
+          </a>
+        </div>
+
         <div className="flex flex-wrap justify-center gap-4 mb-12">
           <a
-            href="#projects"
+            href="https://aisecops.net"
+            target="_blank"
+            rel="noopener noreferrer"
             className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105"
           >
             {heroData.cta}
+          </a>
+          <a
+            href="#projects"
+            className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
+          >
+            Projects
           </a>
           <a
             href="#writing"
             className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
           >
             Writing
-          </a>
-          <a
-            href="#experience"
-            className="border-2 border-blue-600 hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300"
-          >
-            Experience
           </a>
           <a
             href="#contact"
@@ -114,6 +137,9 @@ const Hero: React.FC = () => {
           </a>
           <a href={heroData.socials.medium} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-green-500 transition-colors" aria-label="Medium">
             <FaMedium />
+          </a>
+          <a href="https://aisecops.net" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-blue-400 transition-colors" aria-label="AISecOps">
+            <FaShieldAlt />
           </a>
         </div>
 
