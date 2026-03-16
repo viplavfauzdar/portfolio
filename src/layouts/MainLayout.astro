@@ -35,6 +35,18 @@ const { title, description } = Astro.props;
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://viplavfauzdar.dev" />
     <meta name="twitter:card" content="summary_large_card" />
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-2NCHR95KZV"
+    ></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-2NCHR95KZV');
+    </script>
   </head>
   
   <body class="bg-slate-900 text-slate-100 antialiased">
